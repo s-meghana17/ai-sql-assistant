@@ -107,6 +107,10 @@ http://localhost:8501
 
 ---
 
+## Application Preview
+
+![App Screenshot](assets/1.png)
+
 # Future Improvements
 
 - Automatic schema detection and grounding
