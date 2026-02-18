@@ -29,7 +29,7 @@ The system integrates a Large Language Model (LLM) with a SQLite database and a 
 ---
 
 # Project Structure
-
+```bash
 ai-sql-assistant/
 │
 ├── app.py              # Streamlit frontend  
@@ -37,7 +37,7 @@ ai-sql-assistant/
 ├── execute_sql.py      # Executes SQL queries  
 ├── requirements.txt  
 └── README.md  
-
+```
 ---
 
 # How It Works
